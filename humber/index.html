@@ -233,6 +233,7 @@ const now=new Date(),today=[now.getFullYear(),String(now.getMonth()+1).padStart(
 for(const d of document.querySelectorAll('dt[data-d]'))if(d.dataset.d<today){d.textContent+=' (passed)';d.className=d.nextElementSibling.className='past'}
 draw();
 }
+<p></p> 
 </script>
 </body>
 </html>
