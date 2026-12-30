@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>Clinical informatics resources</title>
+<meta name="claude:search" content="A searchable reading list of 99 clinical informatics resources for Ontario hospitals: MEDITECH and EMR optimization, order sets, AI governance, privacy law, provincial digital health and training. Readers search, filter by topic or priority, and tick off what they have read. White page with black type and one yellow panel. Also called a link library, bookmarks page or resource directory.">
+<meta name="description" content="A searchable list of clinical informatics resources for Ontario hospitals.">
+<!-- Keeps this page out of search engines. Delete the next line if you want people to find it through Google. -->
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f3f3ef);--soft:light-dark(#55554f,#b9b9b2);--slab:light-dark(#e6e6e2,#2a2a28);--line:light-dark(#c4c4be,#4a4a46);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(16px,calc((100vw - 1240px)/2),4vw)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:500;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;font-weight:600;margin:0 0 14px}
+h3{font-size:20px;font-weight:600;margin:36px 0 6px}
+p{margin:0;max-width:68ch}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);background:var(--slab)}
+.first{background:var(--hi);color:#111;padding:clamp(24px,4vw,52px) clamp(16px,4vw,52px) clamp(24px,4vw,52px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.first :focus-visible{outline-color:#111}
+.dates{padding:clamp(24px,4vw,52px) max(16px,4vw) clamp(24px,4vw,52px) clamp(16px,3vw,40px)}
+ol{margin:0;padding-left:1.7em}ol li{padding:5px 0 5px 4px}ol a{font-weight:600}
+dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{margin:0}
+.past{opacity:.6}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr)) auto;gap:12px;align-items:end}
+label{font-weight:600;font-size:14px}
+.tools input[type=search],select{display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font:16px "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--ink);border-radius:0}
+.hide{display:flex;align-items:center;gap:8px;height:46px;white-space:nowrap}
+input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:#111}
+:root[data-theme=dark] input[type=checkbox]{accent-color:var(--hi)}
+#count{margin-top:16px;color:var(--soft)}
+ul{list-style:none;margin:0;padding:0}
+#list li{display:grid;grid-template-columns:44px minmax(0,5fr) minmax(0,6fr) 84px;gap:4px 16px;padding:10px 0;border-top:1px solid var(--line);align-items:start}
+#list li label{display:grid;place-items:center;width:44px;height:44px;margin:-8px 0}
+#list a{font-weight:600}
+.when{font-size:14px;color:var(--soft);text-align:right}
+.now{color:var(--ink);font-weight:600}
+.done a,.done span{color:var(--soft)}.done a{font-weight:400}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+button{font:600 16px "Hanken Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;background:var(--ink);color:var(--bg);border:0;margin-top:12px;cursor:pointer}
+footer{background:var(--slab)}footer p+p{margin-top:10px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.first,.dates{padding:28px max(16px,4vw)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools>:first-child{grid-column:1/-1}
+#list li{grid-template-columns:44px minmax(0,1fr)}#list li>span{grid-column:2;text-align:left}}
+@media(max-width:460px){.tools{grid-template-columns:minmax(0,1fr)}}
+@media print{.tools,button,#list label{display:none}.top{display:block}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Clinical informatics resources</h1>
+<p>A reading list for physician informatics work in Ontario hospitals, with Toronto and provincial sources first. Search it, filter it, and tick off what you have read.</p>
+</header>
+<div class="top">
+<section class="first"><h2>Read these ten first</h2>
+<ol>
+<li><a href="https://tcairem.utoronto.ca/news/t-cairem-releases-free-ai-governance-framework-help-hospitals-adopt-ai-safely-and-effectively">T-CAIREM Healthcare AI Governance Framework</a></li>
+<li><a href="https://www.osler.com/en/insights/reports/a-practical-ai-guide-for-ontario-hospitals/">Osler guide to AI in Ontario hospitals</a></li>
+<li><a href="https://www.ipc.on.ca/en/media/6177/download?attachment=">Ontario privacy commissioner on AI scribes</a></li>
+<li><a href="https://www.canhealth.com/2024/09/03/humber-becomes-meditechs-first-expanse-innovation-partner/">Humber and MEDITECH innovation partnership</a></li>
+<li><a href="https://www.hrh.ca/wp-content/uploads/2026/07/QIP-Narrative-FY-26-27.pdf">Humber quality improvement plan, 2026/27</a></li>
+<li><a href="https://www.ontariohealth.ca/news/memo-further-digital-updates">Ontario Health digital memo, March 2026</a></li>
+<li><a href="https://ontariohealth.ca/news/operational-direction-ereferral-central-intake">eReferral Ontario direction</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6938713">Reducing alert burden in electronic records</a></li>
+<li><a href="https://healthit.gov/clinical-quality-and-safety/safer-guides">SAFER Guides for EHR safety, 2025</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7075531">Seven core measures of EHR use</a></li>
+</ol></section>
+<section class="dates"><h2>Dates to watch in 2027</h2>
+<dl>
+<dt data-d="2027-03-31">March 31</dt><dd><a href="https://www.ontariohealth.ca/news/memo-further-digital-updates">Health Report Manager</a> priority standards due for hospitals</dd>
+<dt data-d="2027-03-31">March 31</dt><dd>New hospital users adopt <a href="https://ontariohealth.ca/news/operational-direction-ereferral-central-intake">eReferral Ontario</a></dd>
+<dt data-d="2027-05-18">May 16 to 18</dt><dd><a href="https://www.e-healthconference.com/">e-Health27</a>, Vancouver</dd>
+<dt data-d="2027-06-04">June 1 to 4</dt><dd><a href="https://www.museweb.org/2027-muse-inspire-conference">MUSE Inspire</a>, the MEDITECH user conference, Orlando</dd>
+<dt data-d="2027-07-01">July 1</dt><dd>First hospital <a href="https://www.oha.com/Legislative%20and%20Legal%20Issues%20Documents1/Backgrounder%20-%20Cyber%20Security%20Regulation%20Under%20the%20Enhancing%20Digital%20Security%20and%20Trust%20Act,%202024.pdf">cyber security assessments</a> due, unless one was done in the year before July 2026</dd>
+</dl></section>
+</div>
+<main class="band">
+<h2>All resources</h2>
+<div class="tools">
+<label for="q">Search<input id="q" type="search" placeholder="Try scribe, order set or privacy" autocomplete="off"></label>
+<label for="topic">Topic<select id="topic"><option value="">All topics</option></select></label>
+<label for="when">Priority<select id="when"><option value="">Any priority</option><option value="0">Now</option><option value="1">Soon</option><option value="2">Reference</option></select></label>
+<label class="hide" for="unread"><input id="unread" type="checkbox">Hide read</label>
+</div>
+<p id="count" role="status"></p>
+<noscript><p>This list needs JavaScript turned on.</p></noscript>
+<div id="list"></div>
+</main>
+<footer class="band">
+<p>Now means the first month, Soon the first six months, and Reference when you need it. A † marks a page that was not opened when this list was compiled, so check it before relying on it.</p>
+<p>This is a personal reading list. It is not an official page of any hospital, vendor or agency, and it is not legal or medical advice. Ticks are saved only in this browser. Compiled December 30, 2026.</p>
+</footer>
+<script>
+{
+// To edit the list: each row is [title, link, why it helps, priority (0 now, 1 soon, 2 reference), 1 if the page was not opened].
+const data={
+"Toronto hospitals and partners":[
+["Humber River Health strategic plan, 2023–26","https://hrh.ca/who-we-are/about-us/strategic-plan","The hospital's mission, priorities and planning documents.",0],
+["Humber quality improvement plan narrative, 2026/27","https://www.hrh.ca/wp-content/uploads/2026/07/QIP-Narrative-FY-26-27.pdf","Describes the Command Centre, predictive analytics and an AI queuing pilot in the emergency department.",0],
+["Humber and MEDITECH innovation partnership","https://www.canhealth.com/2024/09/03/humber-becomes-meditechs-first-expanse-innovation-partner/","MEDITECH's first innovation partnership. Its first priority was using AI to cut physician administrative work.",0],
+["Humber Command Centre study, 2016–2021","https://pmc.ncbi.nlm.nih.gov/articles/PMC10775665/","An exploratory evaluation of a hospital command centre before and during the pandemic.",1],
+["Digital pain alert study in a community hospital","https://www.tandfonline.com/doi/pdf/10.2147/JPR.S477670","An example of evaluating an alert after launch.",2,1],
+["Hennick Humber Hospital naming announcement","https://www.hrh.ca/2026/04/10/media-release-humber-river-health-renames-wilson-site-hennick-humber-hospital-following-transformational-50-million-donation/","The Wilson site took this name in April 2026. The organization is still Humber River Health.",2],
+["T-CAIREM–TAHSN AI in Healthcare Community of Practice","https://tcairem.utoronto.ca/t-cairem-tahsn-ai-healthcare-community-practice","The Toronto academic hospital group for AI governance and adoption.",0],
+["AI at Unity Health Toronto","https://unityhealth.to/about-unity-health/ai-at-unity-health/","A local program with AI tools in clinical use.",1,1],
+["General Medicine Quality Improvement Network","https://ontariohealth.ca/quality/hospital/general-medicine","Ontario hospital data network for comparing general medicine care.",1,1]],
+"MEDITECH and EMR optimization":[
+["MEDITECH's 2026 AI announcements","https://ehr.meditech.com/news/meditech-s-latest-ai-innovations-support-smarter-care-and-stronger-performance","Built-in ambient notes and the Ask Expanse chatbot. It gives no release dates or Canadian availability.",0],
+["Expanse for Physicians","https://ehr.meditech.com/ehr-solutions/expanse-for-physicians","The vendor's overview of physician features.",0],
+["EHR Excellence Toolkits","https://home.meditech.com/en/d/mktcontent/otherfiles/professionalservicestoolkits.pdf","Vendor-led projects of 3 to 6 months on sepsis, heart failure, COPD, telemetry and more.",1],
+["Traverse Exchange Canada","https://blog.meditech.com/meditechs-traverse-exchange-canada-network-advances-health-information-sharing","MEDITECH's network for viewing outside records inside Expanse. Ontario is the first eligible province.",1],
+["MUSE and the 2027 Inspire conference","https://www.museweb.org/2027-muse-inspire-conference","The MEDITECH user community and its annual meeting.",1],
+["MUSE 2026 approved presentations","https://www.museweb.org/inspire-conference-2026/education/presentations","Shows which optimization projects MEDITECH hospitals are running.",2,1],
+["MEDITECH events","https://ehr.meditech.com/events/2026-muse-inspire-conference","Lists the 2026 Clinical Informatics Symposium and MEDITECH LIVE.",2],
+["MEDITECH podcasts","https://ehr.meditech.com/podcasts","Customer and product stories from the vendor.",2,1],
+["Twenty Ontario hospitals on shared Expanse","https://ehr.meditech.com/news/20-ontario-hospitals-transition-to-meditech-expanse-as-members-of-the-one-shared-service","A northeastern Ontario group, including Health Sciences North and Sault Area Hospital.",1]],
+"Decision support, order sets and medication safety":[
+["Ten Commandments for Effective Clinical Decision Support","https://pmc.ncbi.nlm.nih.gov/articles/PMC264429","A short 2003 classic on speed, workflow fit and maintenance.",0],
+["Reducing Alert Burden in Electronic Health Records","https://pmc.ncbi.nlm.nih.gov/articles/PMC6938713","Practical alert governance. One system cut active nurse alerts by 54% and physician alerts by 19% in a year.",0],
+["Systematic review of alert optimization in hospitals","https://pmc.ncbi.nlm.nih.gov/articles/PMC7810441","A multidisciplinary committee was the most common strategy.",1],
+["ISMP guidelines for standard order sets","https://pmc.ncbi.nlm.nih.gov/articles/PMC3956384","A ready reference for reviewing order set design and upkeep.",0],
+["ISMP guidelines for electronic medication information","https://online.ecri.org/hubfs/ISMP/Resources/ISMP_Electronic_Guidelines.pdf","How drug names, doses and units should appear on screen.",1,1],
+["SAFER Guides, 2025","https://healthit.gov/clinical-quality-and-safety/safer-guides","Eight US self-assessments on order entry, test results, downtime and more.",0],
+["North York General's order entry results","https://www.longwoods.com/content/24121/cpoe-with-evidence-based-clinical-decision-support-improves-patient-outcomes-part-2-proof-from","A Toronto community hospital's success factors and outcomes. The full text needs a subscription.",1],
+["COPD admission order sets at a Toronto hospital","https://pmc.ncbi.nlm.nih.gov/articles/PMC4470549","Mean stay fell from 6.5 to 4.1 days in a before-and-after study, so other causes are possible.",1],
+["Evidence2Practice Ontario","https://cep.health/e2p/","Free digital tools for heart failure, diabetes, depression and anxiety, and COPD.",1],
+["Evidence2Practice heart failure order set review toolkit","https://cep.health/e2p/wp-content/uploads/E2P_HF_OrderSetReviewToolkit_Web-Ready_Accessible_FINAL-NOV-30-2022.pdf","A worked Ontario example of an order set review.",1,1],
+["Ontario Health clinical and quality standards","https://www.ontariohealth.ca/clinical/quality-standards.html","The provincial source to check order sets against.",2,1],
+["Quality-Based Procedures","https://www.ontario.ca/page/quality-based-procedures","Links provincial funding to defined care pathways.",2,1],
+["Using Labs Wisely toolkit","https://choosingwiselycanada.org/hospitals/labs-test/","Choosing Wisely Canada's hospital program for reducing low-value tests.",1,1],
+["Reducing repetitive blood tests in hospital","https://pmc.ncbi.nlm.nih.gov/articles/PMC11634256","Canadian summary. Combined education, EMR changes and feedback work best.",2],
+["CAN/HSO 3001 medication management standard","https://ismpcanada.ca/news/new-canadian-medication-management-standard/","The national standard, developed with input from ISMP Canada.",2],
+["ECRI health technology hazards, 2026","https://home.ecri.org/blogs/ecri-news/misuse-of-ai-chatbots-tops-annual-list-of-health-technology-hazards","An annual risk list. Misuse of AI chatbots leads the 2026 edition.",2,1]],
+"Clinical AI governance":[
+["T-CAIREM Healthcare AI Governance Framework","https://tcairem.utoronto.ca/news/t-cairem-releases-free-ai-governance-framework-help-hospitals-adopt-ai-safely-and-effectively","Released October 2026. Asks for a clinical, a technical and an operational owner for every AI tool.",0],
+["Osler guide: governing AI in Ontario hospitals","https://www.osler.com/en/insights/reports/a-practical-ai-guide-for-ontario-hospitals/","Four risk tiers, vendor contract terms, a board checklist and a 12-month roadmap.",0],
+["IPC and Human Rights Commission AI principles","https://www.ohrc.on.ca/en/principles-responsible-use-artificial-intelligence","Six joint principles from two Ontario regulators.",0],
+["IPC: AI scribes, key considerations","https://www.ipc.on.ca/en/media/6177/download?attachment=","Privacy expectations for health organizations using scribes, January 2026.",0],
+["IPC: AI scribes checklist, January 2026","https://ipc.on.ca/en/media/6176/download?attachment=","The companion checklist, usable in vendor reviews.",0,1],
+["CPSO advice: AI in clinical practice","https://www.cpso.on.ca/en/Physicians/Policies-Guidance/Advice-to-the-Profession/AI-Scribes-in-Clinical-Practice","Physicians stay accountable for AI output and need consent before recording.",0],
+["CMPA: AI scribe questions and answers","https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2023/ai-scribes-answers-to-frequently-asked-questions","Medico-legal answers for physicians.",1,1],
+["Ontario AI scribe vendor of record","https://www.supplyontario.ca/news/enhancing-patient-care-ontario-ai-scribe-vor-arrangement-launch/","The provincial vendor list. The page doesn't say whether hospitals can buy from it.",1],
+["Canada Health Infoway AI Scribe Program","https://infoway-inforoute.ca/en/featured-initiatives/ai-scribe-program","The national program and its vetted vendors.",2,1],
+["Infoway toolkit for AI implementers","https://www.infoway-inforoute.ca/en/digital-health-initiatives/innovative-technologies/artificial-intelligence/toolkit-for-ai-implementers","Canadian guidance on putting AI into practice.",1,1],
+["Health Canada guidance on machine learning devices","https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/pre-market-guidance-machine-learning-enabled-medical-devices.html","Published April 2026. What makers of Class II to IV AI devices should submit.",1],
+["Pan-Canadian AI for Health principles","https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/pan-canadian-ai-guiding-principles.html","Shared federal, provincial and territorial principles.",2,1],
+["Canada's Drug Agency 2025 AI Watch List","https://cda-amc.ca/sites/default/files/Tech%20Trends/2025/ER0015=2025_Watch_List.pdf","AI technologies and issues to watch in Canadian care.",2,1],
+["Vector Institute health AI blueprint","https://vectorinstitute.ai/a-strategic-blueprint-for-safe-health-ai-implementation-your-2026-roadmap/","Implementation advice from Toronto's AI institute.",1,1],
+["Joint Commission and CHAI guidance","https://digitalassets.jointcommission.org/api/public/content/dcfcf4f1a0cc45cdb526b3cb034c68c2","The US accreditor's view of responsible AI use in hospitals.",2,1],
+["FUTURE-AI guideline","https://pmc.ncbi.nlm.nih.gov/articles/PMC11795397","An international consensus with 30 best practices, useful as review criteria.",2],
+["CHARTwatch early warning study","https://unityhealth.to/2024/09/ai-tool-study/","St. Michael's saw 26% fewer unexpected deaths on its medicine ward in a before-and-after study.",1],
+["External validation of a sepsis model","https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233","Epic's model missed 67% of sepsis patients at one US centre, which is the case for local testing.",1],
+["Randomized trial of two AI scribes","https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/","238 physicians. One product cut note time by 9.5%, and the other showed no significant change.",0]],
+"Privacy, security and hospital law":[
+["Personal Health Information Protection Act","https://www.ontario.ca/laws/statute/04p03","Ontario's health privacy law, behind most EMR access and AI data questions.",0],
+["Bill 194: cyber security and public sector trust","https://www.ontario.ca/laws/statute/s24024","Created Ontario's framework for cyber security and AI in public bodies.",1,1],
+["O. Reg. 51/26: Cyber Security","https://www.ontario.ca/laws/regulation/260051","Applies to Group A, B and C public hospitals from July 1, 2026.",2],
+["OHA backgrounder on the cyber regulation","https://www.oha.com/Legislative%20and%20Legal%20Issues%20Documents1/Backgrounder%20-%20Cyber%20Security%20Regulation%20Under%20the%20Enhancing%20Digital%20Security%20and%20Trust%20Act,%202024.pdf","Plain summary, including 72-hour reporting of critical incidents.",1],
+["Regulation 965: Hospital Management","https://www.ontario.ca/laws/regulation/900965","The Public Hospitals Act rules on hospital governance and records.",2,1],
+["OHA Compliance Compass, February 2026","https://www.oha.com/Bulletins/Compliance%20Compass%20Bulletin%20-%20Feb%202026.pdf","A digest of legal changes for hospitals. Look for newer issues.",1],
+["First fines under Ontario's health privacy law","https://www.blg.com/en/insights/2025/09/phipa-decision-298-first-imposition-of-administrative-monetary-penalties","A physician misused a shared hospital EHR to find patients for a private clinic. Useful for access audits and training.",1],
+["Ontario Health cyber security direction","https://ontariohealth.ca/news/operational-direction-cyber-security","How hospitals share security services through Local Delivery Groups.",2],
+["CPSO practice obligations, including medical records","https://www.cpso.on.ca/Physicians/Policies-Guidance/Policies/Medical-Records-Documentation","Records must be accurate, timely and tell the story of care. Note templates should support that.",0],
+["CPSO: risks of pre-populated templates","https://dialogue.cpso.on.ca/articles/the-risks-of-pre-populated-templates","A short article for anyone who builds note templates.",1,1],
+["First Nations principles of OCAP","https://fnigc.ca/ocap-training/","Principles and training on First Nations ownership and control of data.",1,1],
+["Governance framework for Black communities' health data","https://km4s.ca/publication/a-data-governance-framework-for-health-data-collected-from-black-communities-in-ontario-2021","An Ontario framework for race-based health data.",1,1]],
+"Ontario digital health systems and standards":[
+["Ontario Health digital memo, March 2026","https://www.ontariohealth.ca/news/memo-further-digital-updates","Priority Health Report Manager standards are due March 31, 2027, with less duplicate faxing.",0],
+["eReferral Ontario and Central Intake direction","https://ontariohealth.ca/news/operational-direction-ereferral-central-intake","Sets hospital adoption steps for imaging, orthopaedics, mental health and cataracts.",0],
+["Digital planning and procurement direction","https://ontariohealth.ca/news/operational-direction-digital-procurement","Hospitals need Ontario Health approval before signing a new hospital information system contract.",1],
+["Clinical viewer consolidation","https://www.ontariohealth.ca/digital/innovations/clinical-viewer","Three provincial viewers will become one. No date is posted.",1],
+["Acute and community data standard, v2.6.2","https://ehealthontario.on.ca/en/standards/acute-and-community-cdr-input-standard-v2.6.2","The technical format for sending hospital records to the province.",2,1],
+["Digital Health Information Exchange","https://www.ontariohealth.ca/digital/standards/info-exchange","The rules that let Ontario Health set interoperability requirements.",2],
+["Provincial EHR and digital health identifier privacy information","https://ontariohealth.ca/about/privacy/resources/ehr-dhi-privacy-information","Background on patient access to provincial records.",2,1],
+["PrescribeIT shutdown","https://canadianhealthcarenetwork.ca/prescribeit-being-shut-down-due-low-adoption-rates-infoway-looks-promote-open-e-prescribing","The national e-prescribing service was set to close May 29, 2026.",0],
+["Bill S-5, Connected Care for Canadians Act","https://openparliament.ca/bills/45-1/S-5/","A federal interoperability bill for health software vendors. It was in House committee on December 9, 2026.",1],
+["Shared Pan-Canadian Interoperability Roadmap update","https://uvic.ca/hsd/hinf/assets/docs/shared-pan-canadian-interoperability-roadmap-progress-update-and-market-guidance.pdf","The national direction on data sharing.",2,1],
+["Canadian Core Data for Interoperability, v1","https://www.cihi.ca/sites/default/files/document/canadian-core-data-interoperability-cacdi-v1-en.pdf","The common data set Canadian systems are being asked to share.",2,1]],
+"Physician change, documentation burden and measurement":[
+["Metrics for physician EHR activity","https://pmc.ncbi.nlm.nih.gov/articles/PMC7075531","Seven core measures, including note time, inbox time and work outside work.",0],
+["EHR use and physician burnout at CAMH","https://pmc.ncbi.nlm.nih.gov/articles/PMC7392132/","Toronto data. Of physicians reporting burnout, 74.5% named the EHR as a contributor.",1],
+["KLAS Clinician EHR Experience 2026","https://klasresearch.com/archcollaborative/report/clinician-ehr-experience-2026/723","A benchmark survey program for EHR satisfaction. Full reports may need membership.",1,1],
+["AMIA 25x5 burden reduction toolkit","https://amia.org/about-amia/amia-25x5/25x5-documentation-burden-reduction-toolkit","Governance, metrics and examples for a documentation burden project.",0],
+["AMA de-implementation checklist","https://www.ama-assn.org/system/files/de-implementation-checklist.pdf","A list of low-value tasks and clicks to consider removing.",0],
+["Effects of a redesigned resident note template","https://pubmed.ncbi.nlm.nih.gov/38882418/","A study of time and note characteristics for internal medicine notes.",2,1],
+["CIHI Hospital Harm indicator","https://www.cihi.ca/en/indicators/hospital-harm","A national measure that depends on good documentation and coding.",1,1],
+["Quality Improvement Plan resources, 2027/28","https://qipnavigator.hqontario.ca/Resources/Resources.aspx","Provincial indicators and technical specifications.",1],
+["HIMSS EMR adoption model","https://himss.org/maturity-models/emram","An international scale for comparing EMR maturity.",2,1],
+["HIMSS analytics maturity model","https://www.himss.org/what-we-do-solutions/digital-health-transformation/maturity-models/adoption-model-analytics-maturity-amam","The matching scale for analytics work.",2,1]],
+"Communities, training and journals":[
+["Training and credentialing of physician informaticists in Canada","https://pmc.ncbi.nlm.nih.gov/articles/PMC9588186/","Explains the gap: the article found no accredited Canadian specialty or fellowship.",1],
+["US clinical informatics board certification","https://support.theabpm.org/hc/en-us/articles/27803816644763-Clinical-Informatics-Certification","The route some Canadian physicians have used. Check current eligibility.",2,1],
+["Digital Health Canada","https://digitalhealthcanada.com/","The national professional association, with certification, an executive forum and webinars.",0],
+["e-Health27 conference","https://www.e-healthconference.com/","A national digital health conference, in Vancouver in May 2027.",1],
+["AMIA clinical informatics community","https://amia.org/news-publications/clinical-informatics-community-practice-update","The US informatics association's group for practising informaticians.",2,1],
+["AMDIS and HIMSS partnership","https://www.himss.org/news-center/himss-and-amdis-announce-exclusive-partnership-support-clinical-executives-and-drive-digit/","AMDIS is the US peer network for physician informatics leaders.",1,1],
+["Health AI Academy, Unity Health Toronto","https://unityhealth.to/2025/12/empowering-health-leaders-for-the-ai-era","Weekly virtual sessions and a one-week fellowship at St. Michael's.",1],
+["Michener AI in healthcare programs","https://michener.ca/artificial-intelligence-in-healthcare","Toronto-based AI courses for clinicians and leaders.",2,1],
+["U of T Executive Master of Health Informatics","https://ihpme.utoronto.ca/programs/health-informatics/emhi-program-details","A formal local credential for working professionals.",2,1],
+["JAMIA","https://academic.oup.com/jamia","The American Medical Informatics Association's research journal.",2,1],
+["Applied Clinical Informatics","https://lp.thieme.de/journals/aci-applied-clinical-informatics/1869-0327","Practical papers on alerts, order sets and implementation.",1,1],
+["Healthcare Quarterly","https://www.longwoods.com/publications/healthcare-quarterly","Canadian hospital leadership and quality articles.",2],
+["Canadian Healthcare Technology events","https://www.canhealth.com/events/","An event calendar from the Canadian trade publication.",2,1]]
+};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const names=['Now','Soon','Reference'],key='informatics-resources';
+const rows=Object.entries(data).flatMap(([t,a])=>a.map(r=>({t,n:r[0],u:r[1],w:r[2],p:r[3],x:r[4],s:(r[0]+' '+r[2]+' '+t).toLowerCase()})));
+let st={read:[]};
+try{st={...st,...JSON.parse(localStorage.getItem(key)||'{}')}}catch{}
+if(!Array.isArray(st.read))st.read=[];
+const read=new Set(st.read);
+$('topic').insertAdjacentHTML('beforeend',Object.keys(data).map(t=>`<option>${esc(t)}</option>`).join(''));
+$('q').value=st.q||'';$('topic').value=st.t in data?st.t:'';$('when').value=['0','1','2'].includes(st.p)?st.p:'';$('unread').checked=!!st.h;
+const save=()=>{try{localStorage.setItem(key,JSON.stringify({read:[...read],q:$('q').value,t:$('topic').value,p:$('when').value,h:$('unread').checked}))}catch{}};
+const say=n=>{$('count').textContent=`Showing ${n} of ${rows.length}. ${rows.filter(r=>read.has(r.u)).length} read.`};
+const draw=()=>{
+ const words=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),t=$('topic').value,p=$('when').value,h=$('unread').checked;
+ const hit=rows.filter(r=>(!t||r.t===t)&&(p===''||r.p===+p)&&!(h&&read.has(r.u))&&words.every(w=>r.s.includes(w)));
+ $('list').innerHTML=Object.keys(data).map(k=>{const g=hit.filter(r=>r.t===k);return g.length?`<h3>${esc(k)}</h3><ul>${g.map(r=>`<li class="${read.has(r.u)?'done':''}"><label><input type="checkbox" data-u="${esc(r.u)}" ${read.has(r.u)?'checked':''}><span class="sr">Mark ${esc(r.n)} as read</span></label><span><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>${r.x?' <span title="Not opened when compiled">†</span>':''}</span><span>${esc(r.w)}</span><span class="when${r.p?'':' now'}">${names[r.p]}</span></li>`).join('')}</ul>`:''}).join('')||'<p>Nothing matches those filters.</p><button id="clear" type="button">Clear filters</button>';
+ say(hit.length)};
+for(const i of['q','topic','when','unread'])$(i).addEventListener('input',()=>{draw();save()});
+$('list').addEventListener('change',e=>{const u=e.target.dataset.u;if(!u)return;e.target.checked?read.add(u):read.delete(u);save();
+ if($('unread').checked)draw();else{e.target.closest('li').classList.toggle('done',e.target.checked);say($('list').querySelectorAll('li').length)}});
+$('list').addEventListener('click',e=>{if(e.target.id==='clear'){$('q').value=$('topic').value=$('when').value='';$('unread').checked=false;draw();save();$('q').focus()}});
+const now=new Date(),today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+for(const d of document.querySelectorAll('dt[data-d]'))if(d.dataset.d<today){d.textContent+=' (passed)';d.className=d.nextElementSibling.className='past'}
+draw();
+}
+</script>
+</body>
+</html>
